@@ -1,4 +1,4 @@
-[https://check-ta-pharmacie.github.io/checktapharmacie/](lien vers le site)
+(https://check-ta-pharmacie.github.io/checktapharmacie/)[lien vers le site]
 
 ### to do
 - gestion des bots? pour l'instant honeypot + check du temps, ajouter cloudfare?
