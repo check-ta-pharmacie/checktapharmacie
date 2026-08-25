@@ -63,6 +63,7 @@ class SiteHeader extends HTMLElement {
         </a>
         <ul class="nav__dropdown">
           <li><a href="${RES}droits.html">Mes droits</a></li>
+          <li><a href="${RES}abus.html">Que faire en cas d'abus?</a></li>
           <span class="nav__sublabel">L'annuaire</span>
           <li><a href="${RES}faq.html">FAQ</a></li>
           <li><a href="${RES}pharmacien.html">Je suis pharmacien·ne</a></li>
@@ -144,14 +145,10 @@ class SiteFooter extends HTMLElement {
     <li><a class="footer__link" href="${RES}pourquoi.html">Pourquoi cet annuaire ?</a></li>
     <li><a class="footer__link" href="${RES}faq.html">FAQ</a></li>
     <li><a class="footer__link" href="${RES}contact.html">Contact</a></li>
+    <li><a class="footer__link" href="${RES}donnees.html">Données Personnelles</a></li>
     <li>
       <a class="footer__link" href="https://www.instagram.com/planningfamilial38/" target="_blank" rel="noopener" aria-label="Instagram">
         <svg class="icon" aria-hidden="true"><use href="${ROOT}assets/icons/sprite.svg#icon-instagram"></use></svg>
-      </a>
-    </li>
-    <li>
-      <a class="footer__link" href="https://www.planning-familial.org/fr/leplanning38" target="_blank" rel="noopener" aria-label="Planning Familial">
-        <svg class="icon" aria-hidden="true"><use href="${ROOT}assets/icons/sprite.svg#icon-bullseye"></use></svg>
       </a>
     </li>
     <a class="nav__login" href="${ROOT}admin.html">Se connecter</a>
