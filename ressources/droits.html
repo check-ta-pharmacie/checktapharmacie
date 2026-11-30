@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Condensed:wght@400;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/styles.css">
 <script src="../js/layout.js" defer></script>
+<script src="../js/droits.js" defer></script>
 </head>
 <body>
 
@@ -18,9 +19,8 @@
   <article class="content">
 
     <header class="content__intro">
-      <h1 class="content__title">Quels sont tes <span class="chalk chalk--dark-cream">droits</span></h1>
-      <p class="content__lead">en tant que patient·e de pharmacie?</p>
-      
+      <h1 class="content__title">Quels sont tes <span class="chalk chalk--dark-cream">droits</span> ?</h1>
+<!--       <p class="content__lead">en tant que patient·e de pharmacie?</p> -->
     </header>
 <div class="content__card">
   <p>
@@ -33,251 +33,583 @@
 <span class="chalk chalk--dark-cream">Focus:</span> les missions des pharmacien·nes
 </summary>
     <div class="content__card">
-      <p>    Une pharmacie est le seul lieu où l'on peut se procurer des médicaments, avec ou sans ordonnance. Mais le rôle des pharmacien·nes va bien au-delà. Le métier de pharmacien·ne repose autant sur le conseil que sur la délivrance : expliquer un traitement, repérer une interaction ou un risque, orienter vers la bonne interlocutrice ou interlocuteur, répondre à une question sans jugement. Les pharmacien·nes sont aussi des actrices et acteurs de prévention et de suivi : vaccination, dépistages, bilans de prévention selon l'âge, accompagnement des femmes enceintes ou des personnes suivant un traitement chronique. Écoute et accompagnement font partie intégrante du métier de pharmacien·ne.
-        <p class="form-section__hint" style="margin-top:.6rem;">
-    Source&nbsp;: <a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli — Les missions du pharmacien d'officine</a>
-  </p>
-  </details>
-<!-- ============================================================
-     CONTRACEPTION ET PRÉSERVATIFS
-     ============================================================ -->
-<h2 class="form-section__title" style="margin-top:2.5rem;">Contraception et préservatifs</h2>
-<p>Remboursés à 100% pour toute personne de moins de 26 ans: certaines pilules, les implants hormonaux, les progestatifs injectables, les dispositifs intra-utérins (DIU), les diaphragmes, ainsi que certains préservatifs féminins et masculins et certains autres moyens de contraception.</p>
-
-<details name="age-contraception" style="margin-top:1.5rem;">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai moins de 18 ans
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p><strong>Préservatifs masculins</strong><br>
-    Gratuits, anonyme, sans carte Vitale. Une date de naissance suffit, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
-    <p class="form-section__hint" style="margin-top:.4rem;">Be Loved, Eden, Eden Perlés, Manix Classic, Manix Sensitivity (sans latex), Soft, Sortez couverts !, Sure &amp; Smile</p>
-
-    <p style="margin-top:1.2rem;"><strong>Préservatifs féminins</strong><br>
-    Gratuits, anonyme, sans carte Vitale. Une date de naissance suffit, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
-    <p class="form-section__hint" style="margin-top:.4rem;">Be Loved Free, Ormelle</p>
-
-    <p style="margin-top:1.2rem;"><strong>Contraception (pilule, implant, DIU, diaphragme...)</strong><br>
-    Une ordonnance <strong>et</strong> une carte Vitale sont obligatoires — il n'existe pas de procédure sans carte Vitale pour ce type de contraception. Délivrée sans avance de frais, et le parcours de contraception des personnes mineures est protégé par le secret. Si tu ne souhaites pas utiliser ta carte Vitale, la pharmacie ne peut pas te délivrer le traitement dans ce cadre&nbsp;: une structure comme le Planning Familial peut en revanche t'en fournir.</p>
-
-    <p class="form-section__hint" style="margin-top:1rem;">
-      Source&nbsp;: <a href="https://www.ameli.fr/isere/assure/remboursements/rembourse/contraception-ivg/contraception" target="_blank" rel="noopener">Ameli — Contraception</a>
-    </p>
-  </div>
-</details>
-
-<details name="age-contraception">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai entre 18 et 26 ans
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p><strong>Préservatifs masculins</strong><br>
-    Gratuits avec ta carte Vitale, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
-    <p class="form-section__hint" style="margin-top:.4rem;">Be Loved, Eden, Eden Perlés, Manix Classic, Manix Sensitivity (sans latex), Soft, Sortez couverts !, Sure &amp; Smile</p>
-
-    <p style="margin-top:1.2rem;"><strong>Préservatifs féminins</strong><br>
-    Gratuits avec ta carte Vitale, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
-    <p class="form-section__hint" style="margin-top:.4rem;">Be Loved Free, Ormelle</p>
-
-    <p style="margin-top:1.2rem;"><strong>Contraception (pilule, implant, DIU, diaphragme...)</strong><br>
-    Ordonnance et carte Vitale obligatoires. Prise en charge à 100&nbsp;% par l'Assurance Maladie, sans avance de frais.</p>
-
-    <p class="form-section__hint" style="margin-top:1rem;">
-      Source&nbsp;: <a href="https://www.ameli.fr/isere/assure/remboursements/rembourse/contraception-ivg/contraception" target="_blank" rel="noopener">Ameli — Contraception</a>
-    </p>
-  </div>
-</details>
-
-<details name="age-contraception">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai 26 ans ou plus
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p><strong>Préservatifs</strong><br>
-    Remboursés uniquement sur prescription médicale, avec carte Vitale&nbsp;: 65&nbsp;% pris en charge par l'Assurance Maladie, les 35&nbsp;% restants à ta charge ou celle de ta mutuelle. Le prix des marques remboursées est réglementé.</p>
-
-    <p style="margin-top:1.2rem;"><strong>Contraception (pilule, implant, DIU, diaphragme...)</strong><br>
-    Ordonnance et carte Vitale obligatoires. Prise en charge à 65&nbsp;% par l'Assurance Maladie, les 35&nbsp;% restants à ta charge ou celle de ta mutuelle. Les implants hormonaux sont remboursés à 65&nbsp;% jusqu'à 40 ans seulement, non remboursés au-delà.</p>
-
-    <p class="form-section__hint" style="margin-top:1rem;">
-      Source&nbsp;: <a href="https://www.ameli.fr/isere/assure/remboursements/rembourse/contraception-ivg/contraception" target="_blank" rel="noopener">Ameli — Contraception</a>
-    </p>
-  </div>
-</details>
-
-<!-- ============================================================
-     CONTRACEPTION D'URGENCE ET IVG
-     ============================================================ -->
-<h2 class="form-section__title" style="margin-top:3rem;">Contraception d'urgence et IVG</h2>
-<p>La contraception d'urgence ("pilule du lendemain", sans ordonnance) et l'IVG médicamenteuse (avec ordonnance) sont prises en charge à 100&nbsp;%, pour toute femme, mineure ou majeure.</p>
-
-<details name="age-urgence" style="margin-top:1.5rem;">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai moins de 18 ans
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p><strong>Contraception d'urgence (pilule du lendemain)</strong><br>
-    Gratuite, sans ordonnance, sans carte Vitale. Une date de naissance suffit pour que la pharmacie puisse facturer le traitement à la Sécurité sociale. Tu ne paies rien au comptoir.</p>
-
-    <p style="margin-top:1rem;"><strong>IVG médicamenteuse</strong><br>
-    Sur ordonnance d'un médecin ou d'une sage-femme (y compris en téléconsultation - contacte le Planning Familial 38), les médicaments sont délivrés directement en pharmacie. Prise en charge à 100&nbsp;% par l'Assurance Maladie, sans avance de frais. L'anonymat est garanti si tu le demandes, y compris auprès de tes parents — aucun consentement parental n'est requis.</p>
-        <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/isere/assure/sante/themes/contraception-urgence/contraception-urgence-gratuite" target="_blank" rel="noopener">Ameli — Contraception d'urgence</a>,
-      <a href="https://www.ameli.fr/assure/remboursements/rembourse/contraception-ivg/ivg" target="_blank" rel="noopener">Ameli — IVG</a>,
-      </p>
-  </div>
-</details>
-
-<details name="age-urgence">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai plus de 18 ans
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p><strong>Contraception d'urgence (pilule du lendemain)</strong><br>
-    Toujours gratuite et sans ordonnance, quel que soit ton âge. Ta carte Vitale est nécessaire pour la facturation. Tu ne paies rien au comptoir.</p>
-
-    <p style="margin-top:1rem;"><strong>IVG médicamenteuse</strong><br>
-    Sur ordonnance d'un médecin ou d'une sage-femme (y compris en téléconsultation), les médicaments sont délivrés directement en pharmacie. Prise en charge à 100&nbsp;% par l'Assurance Maladie, sans avance de frais, avec anonymat garanti si tu le demandes.</p>
-            <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/isere/assure/sante/themes/contraception-urgence/contraception-urgence-gratuite" target="_blank" rel="noopener">Ameli — Contraception d'urgence</a>,
-      <a href="https://www.ameli.fr/assure/remboursements/rembourse/contraception-ivg/ivg" target="_blank" rel="noopener">Ameli — IVG</a>,
-      </p>
-  </div>
-</details>
-
-    <details>
-      <summary style="font-family:var(--font-mono); font-weight:300; font-size:0.95rem; cursor:pointer; padding:.8em 0; margin-top:1.5rem; color:var(--teal);">
-<span class="chalk chalk--dark-cream">Focus:</span> les deux traitements de la contraception d'urgence
-</summary>
-    <div class="content__card">
-      <p><strong>Norlévo©</strong> et ses génériques (lévonorgestrel — Biogaran, Mylan, EG, Cristers)<br>
-      1 comprimé, à prendre dans les 3 jours suivant un rapport non protégé ou mal protégé.</p>
-   </div>
-    <div class="content__card">
-
-   
-      <p style="margin-top:1rem;"><strong>EllaOne©</strong> (ulipristal acétate)<br>
-      1 comprimé, à prendre dans les 5 jours suivant un rapport non protégé ou mal protégé.</p>
-
-      <p style="margin-top:1rem;">⚠️ EllaOne peut réduire l'effet contraceptif des autres contraceptions hormonales (pilules estroprogestatives ou progestatives seules). <strong>Il faut donc utiliser une contraception non hormonale complémentaire (préservatif) jusqu'aux règles suivantes.</strong> <p class="form-section__hint" style="margin-top:.6rem;">
-    Source&nbsp;: <a href="https://www.vidal.fr/medicaments/gammes/ellaone-42960.html" target="_blank" rel="noopener">Vidal — EllaOne</a></p>
+      <p>Une pharmacie est le seul lieu où l'on peut se procurer des médicaments, avec ou sans ordonnance. Mais le rôle des pharmacien·nes va bien au-delà. Le métier de pharmacien·ne repose autant sur le conseil que sur la délivrance : expliquer un traitement, repérer une interaction ou un risque, orienter vers la bonne interlocutrice ou interlocuteur, répondre à une question sans jugement. Les pharmacien·nes sont aussi des actrices et acteurs de prévention et de suivi : vaccination, dépistages, bilans de prévention selon l'âge, accompagnement des femmes enceintes ou des personnes suivant un traitement chronique. Écoute et accompagnement font partie intégrante du métier de pharmacien·ne.</p>
+      <p class="form-section__hint">Source&nbsp;: <a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli — Les missions du pharmacien d'officine</a></p>
     </div>
-        </details>
-
-    <!-- ============================================================
-         DÉPISTAGE / VACCINATION
-         ============================================================ -->
-    <h2 class="form-section__title" style="margin-top:3rem;">Dépistage et vaccination</h2>
-  <details>
-  <summary style="font-family:var(--font-title); font-weight:500; font-size:1.2rem; cursor:pointer; margin-top:1rem;">
-Autotest et dépistage VIH  </summary>
-
-<p style="margin-top:1rem;"><strong>Autotest VIH</strong>: en vente libre en pharmacie, sans ordonnance, quel que soit ton âge. Résultat en 15 à 30 minutes, à faire chez toi. En cas de résultat positif, un test de confirmation en laboratoire reste nécessaire.</p>
-
-<p style="margin-top:.5rem;"><strong>Dépistage du VIH </strong>en laboratoire (« Mon test IST »): gratuit à 100&nbsp;%, sans ordonnance et sans rendez-vous — sans différence selon ton âge.</p>
-    <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/assure/sante/themes/mst-ist/depistage" target="_blank" rel="noopener">Ameli — Mon test IST</a>,
-      <a href="https://www.sidaction.org/information/ou-se-faire-depister/" target="_blank" rel="noopener">Sidaction — Autotest VIH</a>,
-    </p>
-</details>
-
-<details>
-  <summary style="font-family:var(--font-title); font-weight:500; font-size:1.2rem; cursor:pointer; margin-top:1rem;">
-Dépistage des autres IST</summary>
-<p style="margin-top:1rem;">Via « Mon test IST », en laboratoire de biologie médicale, sans ordonnance et sans rendez-vous&nbsp;: hépatite B, syphilis, chlamydia et gonorrhée. La prise en charge dépend de ton âge&nbsp;:</p>
-
-<details name="age-ist" style="margin-top:1rem; padding-left:2rem;">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai moins de 26 ans
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p >Gratuit à 100&nbsp;%, sans avance de frais. Il suffit de te présenter en laboratoire et de demander « Mon test IST ».</p>
-        <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/assure/sante/themes/mst-ist/depistage" target="_blank" rel="noopener">Ameli — Mon test IST</a>,
-    </p>
-  </div>
-</details>
-
-<details name="age-ist" style="padding-left:2rem;">
-  <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-    J'ai 26 ans ou plus
-  </summary>
-  <div style="padding:.8rem 0 1.5rem;">
-    <p>Remboursé à 60&nbsp;% par l'Assurance Maladie, le reste étant à ta charge ou celle de ta mutuelle.</p>
-        <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/assure/sante/themes/mst-ist/depistage" target="_blank" rel="noopener">Ameli — Mon test IST</a>,
-    </p>
-  </div>
-</details>
-</details>
-
-<details>
-  <summary style="font-family:var(--font-title); font-weight:500; font-size:1.2rem; cursor:pointer; margin-top:1rem;">
-Vaccination papillomavirus et hépatites A et B</summary>
-  <p style="margin-top:1rem;">Les pharmacien·nes peuvent prescrire et administrer directement ces vaccins, à partir de 11 ans — sans distinction supplémentaire selon l'âge au-delà de ce seuil. La prise en charge suit les règles habituelles de remboursement des vaccins.</p>
-      <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli — Missions du pharmacien</a>,
-    </p>
-</details>
-    <!-- ============================================================
-         PROTECTIONS HYGIÉNIQUES RÉUTILISABLES
-         ============================================================ -->
-    <h2 class="form-section__title" style="margin-top:3rem;">Protections hygiéniques réutilisables</h2>
-
-    <details name="age-protections" style="margin-top:1rem;">
-      <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-        J'ai moins de 26 ans
-      </summary>
-      <div style="padding:.8rem 0 1.5rem;">
-        <p>        À partir du 1ᵉʳ octobre 2026&nbsp;: remboursement partiel (65% avec la Sécurité sociale) ou total (si mutuelle complémentaire) des culottes et coupes menstruelles. Les protections jetables ne sont pas concernées.
-</p>
-    <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18883?lang=fr" target="_blank" rel="noopener">Service-public.fr — Protections réutilisables</a>
-    </p>
-      </div>
-    </details>
-
-    <details name="age-protections">
-      <summary style="font-family:var(--font-title); font-weight:700; font-size:1.1rem; cursor:pointer; padding:.8em 0; border-bottom:1px solid rgba(47,45,76,.15);">
-        J'ai 26 ans ou plus
-      </summary>
-      <div style="padding:.8rem 0 1.5rem;">
-        <p>        À partir du 1ᵉʳ octobre 2026&nbsp;: remboursement des culottes et coupes menstruelles pour les bénéficiaires de la Complémentaire santé solidaire (C2S). Sans C2S, les protections réutilisables restent à ta charge.</p>
-            <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18883?lang=fr" target="_blank" rel="noopener">Service-public.fr — Protections réutilisables</a>
-    </p>
-      </div>
-    </details>
-
-    <!-- ============================================================
-         SOURCES
-         ============================================================ -->
-    <p class="form-section__hint" style="margin-top:1rem;">
-      Sources&nbsp;:
-      <a href="https://www.ameli.fr/isere/assure/remboursements/rembourse/contraception-ivg/contraception" target="_blank" rel="noopener">Ameli — Contraception</a>,
-      <a href="https://www.ameli.fr/isere/assure/sante/themes/contraception-urgence/contraception-urgence-gratuite" target="_blank" rel="noopener">Ameli — Contraception d'urgence</a>,
-      <a href="https://www.ameli.fr/isere/assure/actualites/des-preservatifs-sans-latex-desormais-gratuits-pour-les-moins-de-26-ans" target="_blank" rel="noopener">Ameli — Préservatifs</a>,
-      <a href="https://www.ameli.fr/assure/remboursements/rembourse/contraception-ivg/ivg" target="_blank" rel="noopener">Ameli — IVG</a>,
-      <a href="https://www.ameli.fr/assure/sante/themes/mst-ist/depistage" target="_blank" rel="noopener">Ameli — Mon test IST</a>,
-      <a href="https://www.sidaction.org/information/ou-se-faire-depister/" target="_blank" rel="noopener">Sidaction — Autotest VIH</a>,
-      <a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli — Missions du pharmacien</a>,
-      <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18883?lang=fr" target="_blank" rel="noopener">Service-public.fr — Protections réutilisables</a>
-    </p>
-
-
-   </div>
+  </details>
   
-        </details>
+  <p class="form-section__hint" style="margin-top:.6rem;">
+      Dernière mise à jour de la page: 30/11/2026</p>
+  
+<!-- ============================================================
+     MENU DÉROULANT
+     ============================================================ -->
+<div class="form-question theme-picker">
+  <label class="form-question__label" for="theme-select">Choisis un thème</label>
+  <select class="form-select" id="theme-select">
+    <option value="contraception">Contraception et préservatifs</option>
+    <option value="contraception-urgence">Contraception d'urgence</option>
+    <option value="grossesse">Grossesse et test de grossesse</option>
+    <option value="ivg">IVG (interruption volontaire de grossesse)</option>
+    <option value="vih-ist">VIH et IST : prévention et dépistage</option>
+    <option value="vaccination">Vaccins liés à la santé sexuelle</option>
+    <option value="protections">Protections hygiéniques réutilisables</option>
+    <option value="violences">Violences conjugales, sexistes et sexuelles</option>
+    <option value="symptomes">Symptômes et gênes génitales</option>
+    <option value="transition">Traitement hormonal de transition</option>
+    <option value="don-ovocytes">Don d'ovocytes</option>
+    <option value="sante-mentale">Santé mentale et sexualité</option>
+  </select>
+</div>
 
-    </p>
+
+<!-- ============================================================
+     CONTRACEPTION
+     ============================================================ -->
+<section class="theme" id="contraception">
+  <h2 class="form-section__title">Contraception et préservatifs</h2>
+  <p>Il n'existe pas de « meilleure » contraception : la bonne, c'est celle que tu choisis, en fonction de ta vie, de ton corps et de tes envies. Pilule, implant, DIU (stérilet), anneau, patch, diaphragme, préservatifs… tu as le droit d'être informé·e sur toutes les méthodes et d'en changer. Seuls les préservatifs (externes et internes) protègent aussi du VIH et des IST.</p>
+  <p>Remboursés à 100 % pour toute personne de moins de 26 ans : certaines pilules, les implants hormonaux, les progestatifs injectables, les dispositifs intra-utérins (DIU), les diaphragmes, ainsi que certains préservatifs et certains autres moyens de contraception. L'anneau, le patch et certaines pilules ne sont pas remboursés.</p>
+
+  <details class="disclosure" name="age-contraception">
+    <summary>J'ai moins de 18 ans</summary>
+    <div class="disclosure__body">
+      <p><strong>Préservatifs externes (« masculins »)</strong><br>
+      Gratuits, anonymes, sans carte Vitale. Une date de naissance suffit, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
+      <p class="form-section__hint">Be Loved, Eden, Eden Perlés, Manix Classic, Manix Sensitivity (sans latex), Soft, Sortez couverts !, Sure &amp; Smile</p>
+
+      <p><strong>Préservatifs internes (« féminins »)</strong><br>
+      Gratuits, anonymes, sans carte Vitale. Une date de naissance suffit, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
+      <p class="form-section__hint">Be Loved Free, Ormelle</p>
+
+      <p><strong>Contraception (pilule, implant, DIU, diaphragme…)</strong><br>
+      Une ordonnance <strong>et</strong> une carte Vitale sont obligatoires : il n'existe pas de procédure sans carte Vitale pour ce type de contraception. Délivrée sans avance de frais, et le parcours de contraception des personnes mineures est protégé par le secret. Si tu ne souhaites pas utiliser ta carte Vitale, la pharmacie ne peut pas te délivrer le traitement dans ce cadre : une structure comme le Planning Familial peut en revanche t'en fournir.</p>
+    </div>
+  </details>
+
+  <details class="disclosure" name="age-contraception">
+    <summary>J'ai entre 18 et 26 ans</summary>
+    <div class="disclosure__body">
+      <p><strong>Préservatifs externes (« masculins »)</strong><br>
+      Gratuits avec ta carte Vitale, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
+      <p class="form-section__hint">Be Loved, Eden, Eden Perlés, Manix Classic, Manix Sensitivity (sans latex), Soft, Sortez couverts !, Sure &amp; Smile</p>
+
+      <p><strong>Préservatifs internes (« féminins »)</strong><br>
+      Gratuits avec ta carte Vitale, à raison d'une boîte par passage. Tu ne paies rien au comptoir.</p>
+      <p class="form-section__hint">Be Loved Free, Ormelle</p>
+
+      <p><strong>Contraception (pilule, implant, DIU, diaphragme…)</strong><br>
+      Ordonnance et carte Vitale obligatoires. Prise en charge à 100 % par l'Assurance Maladie, sans avance de frais.</p>
+    </div>
+  </details>
+
+  <details class="disclosure" name="age-contraception">
+    <summary>J'ai 26 ans ou plus</summary>
+    <div class="disclosure__body">
+      <p><strong>Préservatifs</strong><br>
+      Remboursés uniquement sur prescription médicale, avec carte Vitale : 65 % pris en charge par l'Assurance Maladie, les 35 % restants à ta charge ou celle de ta mutuelle. Le prix des marques remboursées est réglementé.</p>
+
+      <p><strong>Contraception (pilule, implant, DIU, diaphragme…)</strong><br>
+      Ordonnance et carte Vitale obligatoires. Prise en charge à 65 % par l'Assurance Maladie, les 35 % restants à ta charge ou celle de ta mutuelle. Les implants hormonaux sont remboursés à 65 % jusqu'à 40 ans seulement, non remboursés au-delà.</p>
+    </div>
+  </details>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où se procurer une contraception ?</span>
+    <ul>
+      <li><strong>En pharmacie</strong> : préservatifs (gratuits avant 26 ans), et pilule, anneau, patch, implant ou DIU sur ordonnance.</li>
+      <li><strong>Au Planning Familial et dans les centres de santé sexuelle</strong> : informations, préservatifs, pilule d'urgence et contraception. Pour une prescription (pilule, implant, DIU), une consultation avec un·e médecin ou une sage-femme est nécessaire. Gratuit et confidentiel.</li>
+      <li><strong>Chez un·e médecin, un·e gynécologue ou une sage-femme</strong> : prescription de toutes les méthodes, pose et retrait d'implant ou de DIU.</li>
+      <li><strong>Préservatifs gratuits</strong> : aussi dans les associations de prévention et les centres de dépistage.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.planning-familial.org/fr/contraception-101" target="_blank" rel="noopener">Planning Familial : la contraception</a></li>
+      <li><a href="https://www.planning-familial.org/fr/pilloops-lappli-pour-suivre-votre-prise-de-pilule-plus-facilement-334" target="_blank" rel="noopener">Pill'oops : l'appli pour suivre sa prise de pilule</a></li>
+      <li><a href="https://ivg-contraception-sexualites.org/" target="_blank" rel="noopener">Numéro vert Sexualités, Contraception, IVG : 0 800 08 11 11</a></li>
+      <li><a href="https://www.ameli.fr/isere/assure/remboursements/rembourse/contraception-ivg/contraception" target="_blank" rel="noopener">Ameli : remboursement de la contraception</a></li>
+      <li><a href="https://www.ameli.fr/isere/assure/actualites/des-preservatifs-sans-latex-desormais-gratuits-pour-les-moins-de-26-ans" target="_blank" rel="noopener">Ameli : préservatifs gratuits pour les moins de 26 ans</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     CONTRACEPTION D'URGENCE
+     ============================================================ -->
+<section class="theme" id="contraception-urgence">
+  <h2 class="form-section__title">Contraception d'urgence</h2>
+  <p>La contraception d'urgence (« pilule du lendemain ») est délivrée <strong>gratuitement et sans ordonnance</strong> en pharmacie, quel que soit ton âge. Plus elle est prise tôt, plus elle est efficace.</p>
+  
+    <details class="disclosure disclosure--focus">
+    <summary><span class="chalk chalk--dark-cream">Focus :</span> les deux pilules de contraception d'urgence</summary>
+    <div class="content__card">
+      <p><strong>Norlévo©</strong> et ses génériques (lévonorgestrel : Biogaran, Mylan, EG, Cristers)<br>
+      1 comprimé, à prendre dans les 3 jours suivant un rapport non protégé ou mal protégé.</p>
+    </div>
+    <div class="content__card">
+      <p><strong>EllaOne©</strong> (ulipristal acétate)<br>
+      1 comprimé, à prendre dans les 5 jours suivant un rapport non protégé ou mal protégé.</p>
+      <p>⚠️ EllaOne peut réduire l'effet des contraceptions hormonales (pilules estroprogestatives ou progestatives seules). <strong>Il faut donc utiliser en plus une contraception non hormonale (préservatif) jusqu'aux règles suivantes.</strong></p>
+      <p class="form-section__hint">Source : <a href="https://www.vidal.fr/medicaments/gammes/ellaone-42960.html" target="_blank" rel="noopener">Vidal : EllaOne</a></p>
+    </div>
+  </details>
+  
+  <p>Un DIU au cuivre posé par un·e médecin ou une sage-femme dans les 5 jours est aussi une contraception d'urgence. Elle ne protège pas des IST : pense au dépistage, et fais un test de grossesse environ 3 semaines après le rapport.</p>
+
+  <details class="disclosure" name="age-urgence">
+    <summary>J'ai moins de 18 ans</summary>
+    <div class="disclosure__body">
+      <p><strong>Pilule du lendemain</strong><br>
+      Gratuite, sans ordonnance, sans carte Vitale. Une date de naissance suffit pour que la pharmacie puisse facturer le traitement à la Sécurité sociale. Tu ne paies rien au comptoir. Tu peux aussi l'obtenir auprès de l'infirmerie scolaire ou d'un Planning Familial.</p>
+    </div>
+  </details>
+
+  <details class="disclosure" name="age-urgence">
+    <summary>J'ai 18 ans ou plus</summary>
+    <div class="disclosure__body">
+      <p><strong>Pilule du lendemain</strong><br>
+      Toujours gratuite et sans ordonnance, quel que soit ton âge. Ta carte Vitale est nécessaire pour la facturation. Tu ne paies rien au comptoir.</p>
+    </div>
+  </details>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où obtenir la contraception d'urgence ?</span>
+    <ul>
+      <li><strong>En pharmacie</strong> : sans ordonnance, sans rendez-vous, gratuitement.</li>
+      <li><strong>Au Planning Familial et dans les centres de santé sexuelle</strong> : gratuitement, sans ordonnance.</li>
+      <li><strong>À l'infirmerie scolaire</strong> : pour les élèves, collège et lycée.</li>
+      <li><strong>Chez un·e médecin ou une sage-femme</strong> : pour la pose d'un DIU au cuivre dans les 5 jours.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.planning-familial.org/fr/la-contraception-durgence-339" target="_blank" rel="noopener">Planning Familial : la contraception d'urgence</a></li>
+      <li><a href="https://www.ameli.fr/isere/assure/sante/themes/contraception-urgence/contraception-urgence-gratuite" target="_blank" rel="noopener">Ameli : contraception d'urgence gratuite</a></li>
+      <li><a href="https://ivg-contraception-sexualites.org/" target="_blank" rel="noopener">Numéro vert Sexualités, Contraception, IVG : 0 800 08 11 11</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     GROSSESSE ET TEST DE GROSSESSE
+     ============================================================ -->
+<section class="theme" id="grossesse">
+  <h2 class="form-section__title">Grossesse et test de grossesse</h2>
+  <p>Un retard de règles, un doute après un rapport ? Un test de grossesse permet d'être fixé·e. Quel que soit le résultat, tu peux être accompagné·e sans jugement, que tu souhaites poursuivre la grossesse ou non.</p>
+
+  <p><strong>Test urinaire</strong><br>
+  En vente libre en pharmacie (environ 7 à 10 €) et en grande surface, sans ordonnance. Il est fiable à partir du jour prévu des règles, ou environ 3 semaines après le rapport à risque. Il est <strong>gratuit au Planning Familial</strong>.</p>
+
+  <p><strong>Prise de sang (dosage bêta-hCG)</strong><br>
+  En laboratoire, plus précoce et plus précise. Remboursée par l'Assurance Maladie sur ordonnance d'un·e médecin ou d'une sage-femme.</p>
+
+  <p><strong>Si le test est positif</strong><br>
+  Tu peux prendre le temps d'en parler avec un·e professionnel·le. Si tu souhaites poursuivre la grossesse, un·e médecin ou une sage-femme assurera le suivi (pris en charge par l'Assurance Maladie). Si tu ne souhaites pas la poursuivre, tu as le droit d'avoir recours à une IVG : consulte rapidement le thème <a href="#ivg" data-theme-link="ivg">IVG</a>, car il existe des délais légaux.</p>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où faire un test de grossesse ?</span>
+    <ul>
+      <li><strong>En pharmacie ou en grande surface</strong> : test urinaire, sans ordonnance (payant).</li>
+      <li><strong>Au Planning Familial et dans les centres de santé sexuelle</strong> : test urinaire gratuit, avec la possibilité d'en parler sur place.</li>
+      <li><strong>En laboratoire</strong> : prise de sang, sur ordonnance d'un·e médecin ou d'une sage-femme.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://ivg-contraception-sexualites.org/" target="_blank" rel="noopener">Numéro vert Sexualités, Contraception, IVG : 0 800 08 11 11</a></li>
+      <li><a href="https://www.planning-familial.org/fr/pres-de-chez-vous" target="_blank" rel="noopener">Trouver un Planning Familial près de chez toi</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     IVG
+     ============================================================ -->
+<section class="theme" id="ivg">
+  <h2 class="form-section__title">IVG (interruption volontaire de grossesse)</h2>
+  <p>Toute personne enceinte, majeure ou mineure, peut décider seule d'interrompre sa grossesse. L'IVG est possible jusqu'à <strong>14 semaines de grossesse</strong> (16 semaines après le début des dernières règles) et prise en charge à <strong>100 %</strong> par l'Assurance Maladie, pour tout le monde.</p>
+  <p>Deux méthodes existent : médicamenteuse ou instrumentale (par aspiration). Le choix dépend de toi et du stade de la grossesse.</p>
+
+  <p><strong>IVG médicamenteuse en ville</strong><br>
+  Possible jusqu'à 7 semaines de grossesse (9 semaines après le début des dernières règles), avec un·e médecin ou une sage-femme, y compris en téléconsultation. Les médicaments peuvent être délivrés directement en pharmacie, sur ordonnance, sans avance de frais.</p>
+
+  <details class="disclosure" name="age-ivg">
+    <summary>J'ai moins de 18 ans</summary>
+    <div class="disclosure__body">
+      <p>Aucun consentement parental n'est requis. Si tu ne veux pas en parler à tes parents, tu dois simplement être accompagné·e par une personne majeure de ton choix. Un entretien avec un·e professionnel·le (par exemple au Planning Familial) est obligatoire avant l'IVG. L'anonymat est garanti si tu le demandes, et tu ne paies rien.</p>
+    </div>
+  </details>
+
+  <details class="disclosure" name="age-ivg">
+    <summary>J'ai 18 ans ou plus</summary>
+    <div class="disclosure__body">
+      <p>Prise en charge à 100 % par l'Assurance Maladie, sans avance de frais, avec anonymat garanti si tu le demandes. Un entretien avec un·e professionnel·le t'est proposé, mais il n'est pas obligatoire.</p>
+    </div>
+  </details>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où s'adresser pour une IVG ?</span>
+    <ul>
+      <li><strong>Au Planning Familial et dans les centres de santé sexuelle</strong> : information, entretien, orientation, et IVG médicamenteuse dans certains centres.</li>
+      <li><strong>Chez certain·es médecins ou sages-femmes en ville</strong> : IVG médicamenteuse, y compris en téléconsultation.</li>
+      <li><strong>À l'hôpital, en clinique ou en centre de santé agréé</strong> : toutes les méthodes, médicamenteuse et instrumentale.</li>
+      <li><strong>En pharmacie</strong> : délivrance des médicaments de l'IVG sur ordonnance.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.planning-familial.org/fr/avortement-100" target="_blank" rel="noopener">Planning Familial : l'avortement</a></li>
+      <li><a href="https://ivg.gouv.fr" target="_blank" rel="noopener">ivg.gouv.fr : le site officiel</a></li>
+      <li><a href="https://ivg-contraception-sexualites.org/" target="_blank" rel="noopener">Numéro vert Sexualités, Contraception, IVG : 0 800 08 11 11</a></li>
+      <li><a href="https://www.ameli.fr/assure/remboursements/rembourse/contraception-ivg/ivg" target="_blank" rel="noopener">Ameli : remboursement de l'IVG</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     VIH / IST
+     ============================================================ -->
+<section class="theme" id="vih-ist">
+  <h2 class="form-section__title">VIH et IST : prévention et dépistage</h2>
+  <p>Les infections sexuellement transmissibles (IST) passent souvent inaperçues : seul un test permet de savoir. Les préservatifs externes et internes sont le seul moyen de se protéger à la fois du VIH et des autres IST. Il existe aussi des traitements de prévention du VIH, avant ou après une prise de risque.</p>
+
+  <details class="disclosure">
+    <summary>Autotest et dépistage du VIH</summary>
+    <div class="disclosure__body">
+      <p><strong>Autotest VIH</strong> : en vente libre en pharmacie, sans ordonnance, quel que soit ton âge. Résultat en 15 à 30 minutes, à faire chez toi. En cas de résultat positif, un test de confirmation en laboratoire est nécessaire.</p>
+      <p><strong>Dépistage du VIH en laboratoire</strong> (« Mon test IST ») : gratuit, sans ordonnance et sans rendez-vous, quel que soit ton âge. Il est aussi gratuit dans les CeGIDD (centres de dépistage).</p>
+    </div>
+  </details>
+
+  <details class="disclosure">
+    <summary>Dépistage des autres IST</summary>
+    <div class="disclosure__body">
+      <p>Via « Mon test IST », en laboratoire, sans ordonnance et sans rendez-vous : hépatite B, syphilis, chlamydia et gonorrhée. La prise en charge dépend de ton âge :</p>
+
+      <details class="disclosure disclosure--nested" name="age-ist">
+        <summary>J'ai moins de 26 ans</summary>
+        <div class="disclosure__body">
+          <p>Gratuit à 100 %, sans avance de frais. Il suffit de te présenter en laboratoire et de demander « Mon test IST ».</p>
+        </div>
+      </details>
+
+      <details class="disclosure disclosure--nested" name="age-ist">
+        <summary>J'ai 26 ans ou plus</summary>
+        <div class="disclosure__body">
+          <p>Remboursé à 60 % par l'Assurance Maladie, le reste étant à ta charge ou celle de ta mutuelle.</p>
+        </div>
+      </details>
+    </div>
+  </details>
+
+  <details class="disclosure">
+    <summary>PrEP et traitement post-exposition (TPE)</summary>
+    <div class="disclosure__body">
+      <p><strong>PrEP</strong> : un traitement pris <em>avant</em> les rapports pour éviter d'être contaminé·e par le VIH. Tout·e médecin peut la prescrire ; elle est ensuite délivrée en pharmacie et remboursée à 100 %. Une version injectable existe aussi depuis 2026.</p>
+      <p><strong>TPE</strong> : en cas de prise de risque (rapport non protégé, préservatif qui craque…), un traitement d'urgence peut empêcher l'infection. Il faut consulter <strong>le plus vite possible, et au plus tard dans les 48 heures</strong>, aux urgences de l'hôpital ou dans un CeGIDD.</p>
+    </div>
+  </details>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où se faire dépister ou se protéger ?</span>
+    <ul>
+      <li><strong>Dans un CeGIDD (centre de dépistage)</strong> : dépistage gratuit, anonyme si tu le souhaites ; préservatifs gratuits ; PrEP et TPE.</li>
+      <li><strong>En laboratoire</strong> : « Mon test IST », sans ordonnance ni rendez-vous.</li>
+      <li><strong>Au Planning Familial et dans les centres de santé sexuelle</strong> : dépistage des IST et préservatifs gratuits.</li>
+      <li><strong>En pharmacie</strong> : autotest VIH, préservatifs, et PrEP sur ordonnance.</li>
+      <li><strong>Aux urgences de l'hôpital</strong> : TPE en cas de prise de risque, 24h/24, dans les 48 heures.</li>
+      <li><strong>Chez un·e médecin</strong> : prescription de la PrEP et des tests.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.planning-familial.org/fr/vihsida-et-ist-102" target="_blank" rel="noopener">Planning Familial : VIH/sida et IST</a></li>
+      <li><a href="https://www.sida-info-service.org/" target="_blank" rel="noopener">Sida Info Service</a></li>
+      <li><a href="https://www.ameli.fr/assure/sante/themes/mst-ist/depistage" target="_blank" rel="noopener">Ameli : Mon test IST</a></li>
+      <li><a href="https://www.sidaction.org/information/ou-se-faire-depister/" target="_blank" rel="noopener">Sidaction : où se faire dépister</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     VACCINATION
+     ============================================================ -->
+<section class="theme" id="vaccination">
+  <h2 class="form-section__title">Vaccins liés à la santé sexuelle</h2>
+  <p>Certaines infections qui se transmettent lors des rapports sexuels peuvent être évitées grâce à un vaccin. Les pharmacien·nes peuvent prescrire et faire ces vaccins directement, à partir de 11 ans.</p>
+
+  <p><strong>Papillomavirus (HPV)</strong><br>
+  Protège contre des virus responsables de verrues génitales et de plusieurs cancers (col de l'utérus, anus, gorge…). Recommandé pour toutes et tous entre 11 et 14 ans, avec un rattrapage possible <strong>jusqu'à 26 ans révolus</strong> depuis décembre 2025, quel que soit le genre ou l'orientation sexuelle. Remboursé à 65 % (le reste est généralement pris en charge par la mutuelle).</p>
+
+  <p><strong>Hépatite B</strong><br>
+  Se transmet notamment par voie sexuelle. Le vaccin est recommandé pour toutes et tous ; si tu n'as pas été vacciné·e enfant, un rattrapage est possible.</p>
+
+  <p><strong>Hépatite A</strong><br>
+  Peut se transmettre lors de certaines pratiques sexuelles. La vaccination est recommandée notamment pour les rapports homosexuels entre personnes de genre masculin.</p>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où se faire vacciner ?</span>
+    <ul>
+      <li><strong>En pharmacie</strong> : prescription et vaccination directement, à partir de 11 ans.</li>
+      <li><strong>Chez un·e médecin, une sage-femme ou un·e infirmier·e</strong> : prescription et vaccination.</li>
+      <li><strong>Au collège</strong> : vaccination HPV proposée gratuitement en classe de 5ᵉ.</li>
+      <li><strong>Dans un CeGIDD ou un centre de vaccination</strong> : vaccins hépatite B, hépatite A et HPV selon les centres.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.sante.fr/node/1246917" target="_blank" rel="noopener">Santé.fr : tout comprendre sur le vaccin HPV</a></li>
+      <li><a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli : les missions du pharmacien</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     PROTECTIONS HYGIÉNIQUES RÉUTILISABLES
+     ============================================================ -->
+<section class="theme" id="protections">
+  <h2 class="form-section__title">Protections hygiéniques réutilisables</h2>
+  <p>Depuis le 1ᵉʳ octobre 2026, les culottes et coupes menstruelles peuvent être remboursées en pharmacie. Les protections jetables ne sont pas concernées.</p>
+
+  <details class="disclosure" name="age-protections">
+    <summary>J'ai moins de 26 ans</summary>
+    <div class="disclosure__body">
+      <p>Remboursement partiel (65 % par la Sécurité sociale) ou total (si tu as une mutuelle) des culottes et coupes menstruelles.</p>
+    </div>
+  </details>
+
+  <details class="disclosure" name="age-protections">
+    <summary>J'ai 26 ans ou plus</summary>
+    <div class="disclosure__body">
+      <p>Remboursement des culottes et coupes menstruelles pour les bénéficiaires de la Complémentaire santé solidaire (C2S). Sans C2S, les protections réutilisables restent à ta charge.</p>
+    </div>
+  </details>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où se procurer des protections réutilisables ?</span>
+    <ul>
+      <li><strong>En pharmacie</strong> : pour bénéficier du remboursement, avec ta carte Vitale.</li>
+      <li><strong>Auprès de ta mutuelle</strong> : pour vérifier ce qui est pris en charge en plus de la Sécurité sociale.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.service-public.gouv.fr/particuliers/actualites/A18883?lang=fr" target="_blank" rel="noopener">Service-public.fr : protections réutilisables</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     VIOLENCES
+     ============================================================ -->
+<section class="theme" id="violences">
+  <h2 class="form-section__title">Violences conjugales, sexistes et sexuelles</h2>
+  <p>Violences dans le couple, agression sexuelle, viol, harcèlement : la personne qui les subit n'est <strong>jamais responsable</strong>. Tu peux en parler, être écouté·e et accompagné·e, même longtemps après les faits.</p>
+
+  <p><strong>En pharmacie</strong><br>
+  Tu peux demander de l'aide au comptoir : le ou la pharmacien·ne peut t'écouter, t'orienter et, si tu es en danger, prévenir la police ou la gendarmerie. Après un rapport non consenti, tu peux y obtenir gratuitement la contraception d'urgence, et te faire orienter rapidement vers un traitement post-exposition au VIH (dans les 48 heures).</p>
+
+  <div class="content__card">
+    <span class="content__notice">Numéros utiles</span>
+    <ul>
+      <li><strong>3919</strong> : Violences Femmes Info, écoute gratuite et anonyme, 24h/24 et 7j/7</li>
+      <li><strong>17</strong> ou <strong>112</strong> : en cas de danger immédiat</li>
+      <li><strong>114</strong> : alerte par SMS si tu ne peux pas parler</li>
+      <li><strong>119</strong> : Allô Enfance en danger, pour les mineur·es</li>
+      <li><strong>0 800 08 11 11</strong> : numéro vert du Planning Familial</li>
+    </ul>
+  </div>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où trouver de l'aide ?</span>
+    <ul>
+      <li><strong>En pharmacie</strong> : écoute, orientation, et alerte des forces de l'ordre si tu es en danger.</li>
+      <li><strong>Au Planning Familial</strong> : écoute et accompagnement, sans jugement, quel que soit ton âge.</li>
+      <li><strong>Aux urgences de l'hôpital</strong> : soins, contraception d'urgence, TPE, et constat des blessures, même sans porter plainte.</li>
+      <li><strong>Au commissariat ou à la gendarmerie</strong> : pour porter plainte ou faire une main courante.</li>
+      <li><strong>Auprès d'associations spécialisées</strong> : accompagnement juridique, social et hébergement.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.planning-familial.org/fr/violences-103" target="_blank" rel="noopener">Planning Familial : les violences</a></li>
+      <li><a href="https://www.planning-familial.org/fr/le-consentement-440" target="_blank" rel="noopener">Planning Familial : le consentement</a></li>
+      <li><a href="https://arretonslesviolences.gouv.fr" target="_blank" rel="noopener">Arrêtons les violences : signalement et ressources</a></li>
+      <li><a href="https://www.allo119.gouv.fr/" target="_blank" rel="noopener">Allô 119</a></li>
+      <!-- Ajouter ici les associations locales (Isère) -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     SYMPTÔMES ET GÊNES GÉNITALES
+     ============================================================ -->
+<section class="theme" id="symptomes">
+  <h2 class="form-section__title">Symptômes et gênes génitales</h2>
+  <p>Démangeaisons, brûlures, pertes inhabituelles, douleurs en urinant… Ces gênes sont fréquentes et on peut en parler sans honte au comptoir. Le ou la pharmacien·ne peut te conseiller, te proposer un traitement ou t'orienter vers un·e médecin ou une sage-femme.</p>
+
+  <p><strong>Mycose génitale</strong><br>
+  Des traitements antifongiques (ovules, crèmes) existent sans ordonnance en pharmacie, surtout si tu as déjà eu une mycose diagnostiquée. Consulte si c'est la première fois, si les symptômes reviennent souvent ou si tu es enceinte.</p>
+
+  <p><strong>Cystite (infection urinaire)</strong><br>
+  Depuis juin 2024, les pharmacien·nes formé·es peuvent faire un test urinaire rapide aux femmes de 16 à 65 ans qui ont des symptômes sans fièvre, et délivrer un antibiotique <strong>sans ordonnance</strong> si le test est positif.</p>
+
+  <p><strong>Quand consulter rapidement</strong><br>
+  En cas de fièvre, de douleurs dans le bas du dos ou le bas-ventre, de saignements inhabituels, de plaies ou de boutons sur les parties génitales. Certains de ces symptômes peuvent être liés à une IST : un <a href="#vih-ist" data-theme-link="vih-ist">dépistage</a> peut être utile.</p>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où consulter ?</span>
+    <ul>
+      <li><strong>En pharmacie</strong> : conseil, traitements sans ordonnance, test et antibiotique pour la cystite.</li>
+      <li><strong>Chez un·e médecin ou une sage-femme</strong> : diagnostic et traitement.</li>
+      <li><strong>Au Planning Familial et dans les centres de santé sexuelle</strong> : écoute et consultation médicale selon les centres.</li>
+      <li><strong>Dans un CeGIDD</strong> : si les symptômes peuvent être liés à une IST.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.sante.fr/angines-et-cystites-les-pharmaciens-peuvent-delivrer-sous-certaines-conditions-des-antibiotiques" target="_blank" rel="noopener">Santé.fr : cystite et antibiotiques en pharmacie</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     TRANSITION HORMONALE
+     ============================================================ -->
+<section class="theme" id="transition">
+  <h2 class="form-section__title">Traitement hormonal de transition</h2>
+  <p>Les personnes trans ont droit à un accueil respectueux en pharmacie, avec le prénom et les pronoms qu'elles utilisent, même s'ils ne correspondent pas encore à ceux de la carte Vitale.</p>
+
+  <p><strong>Accès aux hormones</strong><br>
+  Les hormones de transition sont délivrées en pharmacie sur ordonnance. Le parcours peut être coordonné par un·e médecin généraliste. Depuis juillet 2025, la Haute Autorité de santé a publié des recommandations pour la prise en charge des adultes.</p>
+
+  <p><strong>Remboursement</strong><br>
+  Les soins de transition peuvent être pris en charge à 100 % par l'Assurance Maladie, au titre d'une affection de longue durée (ALD « hors liste »), à demander avec ton ou ta médecin.</p>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où s'adresser ?</span>
+    <ul>
+      <li><strong>Chez un·e médecin généraliste ou endocrinologue</strong> : prescription et suivi du traitement hormonal, demande d'ALD.</li>
+      <li><strong>En pharmacie</strong> : délivrance des hormones sur ordonnance.</li>
+      <li><strong>Au Planning Familial</strong> : écoute et orientation, sans jugement.</li>
+      <li><strong>Auprès d'associations trans</strong> : autosupport, conseils et adresses de professionnel·les bienveillant·es.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://has-sante.fr/jcms/p_3636602/fr/transition-de-genre-la-has-publie-les-premieres-recommandations-sur-la-prise-en-charge-medicale-de-l-adulte" target="_blank" rel="noopener">HAS : recommandations transition de genre (adultes)</a></li>
+      <!-- Ajouter ici les associations locales (Isère / Grenoble) -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     DON D'OVOCYTES
+     ============================================================ -->
+<section class="theme" id="don-ovocytes">
+  <h2 class="form-section__title">Don d'ovocytes</h2>
+  <p>Donner ses ovocytes permet à des personnes qui ne peuvent pas en produire de devenir parents. En France, le don est <strong>volontaire et gratuit</strong> : la donneuse ou le donneur n'est pas rémunéré·e, mais tous ses frais sont pris en charge.</p>
+
+  <p><strong>Qui peut donner ?</strong><br>
+  Toute personne de 18 à 37 ans inclus, en bonne santé, qu'elle ait déjà des enfants ou non.</p>
+
+  <p><strong>Comment ça se passe ?</strong><br>
+  Le don se fait dans un centre hospitalier : entretiens d'information, bilan de santé, puis traitement de stimulation et prélèvement des ovocytes. Le consentement peut être retiré à tout moment jusqu'au don. Les traitements de stimulation peuvent être délivrés en pharmacie.</p>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où s'adresser ?</span>
+    <ul>
+      <li><strong>Dans un centre de don d'ovocytes</strong> : situés dans des hôpitaux (CHU) ; la liste est sur dondovocytes.fr.</li>
+      <li><strong>Chez un·e médecin, un·e gynécologue ou une sage-femme</strong> : pour s'informer avant de se lancer.</li>
+      <li><strong>En pharmacie</strong> : délivrance des traitements de stimulation sur ordonnance.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://www.dondovocytes.fr/" target="_blank" rel="noopener">dondovocytes.fr : le site de l'Agence de la biomédecine</a></li>
+      <li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F24586" target="_blank" rel="noopener">Service-public.fr : don d'ovocytes</a></li>
+      <!-- Ajouter ici le centre de don le plus proche -->
+    </ul>
+  </aside>
+</section>
+
+
+<!-- ============================================================
+     SANTÉ MENTALE ET SEXUALITÉ
+     ============================================================ -->
+<section class="theme" id="sante-mentale">
+  <h2 class="form-section__title">Santé mentale et sexualité</h2>
+  <p>Anxiété autour des rapports, douleurs, baisse de désir, difficultés d'érection, vaginisme, mal-être après des violences, questionnements sur son orientation ou son identité… La sexualité et la santé mentale sont liées, et ces difficultés méritent d'être prises au sérieux.</p>
+
+  <p><strong>À qui en parler ?</strong><br>
+  À ton ou ta médecin, une sage-femme, un·e sexologue, un·e psychologue, ou aux conseiller·es du Planning Familial, qui accueillent sans jugement. Le ou la pharmacien·ne peut aussi être une première porte d'entrée pour être orienté·e.</p>
+
+  <p><strong>En cas de détresse</strong><br>
+  Le <strong>3114</strong> (numéro national de prévention du suicide) répond 24h/24 et 7j/7, gratuitement.</p>
+
+  <div class="content__card theme__where">
+    <span class="content__notice">Où s'adresser ?</span>
+    <ul>
+      <li><strong>Au Planning Familial</strong> : écoute et entretiens avec des conseiller·es, gratuitement.</li>
+      <li><strong>Chez un·e médecin, une sage-femme ou un·e sexologue</strong> : pour les difficultés sexuelles et les douleurs.</li>
+      <li><strong>Chez un·e psychologue</strong> : dont certaines séances peuvent être remboursées.</li>
+      <li><strong>Dans un centre médico-psychologique (CMP)</strong> : consultations gratuites.</li>
+      <li><strong>En pharmacie</strong> : première écoute et orientation.</li>
+    </ul>
+  </div>
+
+  <aside class="content__callout theme__links">
+    <span class="content__notice">Pour aller plus loin</span>
+    <ul>
+      <li><a href="https://ivg-contraception-sexualites.org/" target="_blank" rel="noopener">Numéro vert Sexualités, Contraception, IVG : 0 800 08 11 11</a></li>
+      <li><a href="https://www.planning-familial.org/fr/pres-de-chez-vous" target="_blank" rel="noopener">Trouver un Planning Familial près de chez toi</a></li>
+      <li><a href="https://3114.fr" target="_blank" rel="noopener">3114 : prévention du suicide</a></li>
+      <!-- Ajouter ici d'autres liens -->
+    </ul>
+  </aside>
+</section>
+
 
 
   </article>

@@ -58,15 +58,18 @@ class SiteHeader extends HTMLElement {
       <li><a class="nav__link" href="${ROOT}trouver.html">Trouver une pharmacie</a></li>
       <li class="nav__item--dropdown">
         <a class="nav__link" href="${ROOT}ressources.html" aria-haspopup="true">
-          Ressources
+          En savoir plus
           <svg class="icon" aria-hidden="true"><use href="${ROOT}assets/icons/sprite.svg#icon-chevron-down"></use></svg>
         </a>
         <ul class="nav__dropdown">
+          <span class="nav__sublabel">Ma santé sexuelle</span>
           <li><a href="${RES}droits.html">Mes droits</a></li>
           <li><a href="${RES}abus.html">Que faire en cas d'abus?</a></li>
           <span class="nav__sublabel">L'annuaire</span>
           <li><a href="${RES}faq.html">FAQ</a></li>
           <li><a href="${RES}pharmacien.html">Je suis pharmacien·ne</a></li>
+          <span class="nav__sublabel">Qui sommes nous?</span>
+          <li><a href="${RES}contact.html">Informations et contacts</a></li>
         </ul>
       </li>
       <li><a class="nav__link" href="https://www.helloasso.com/associations/planning-familial-isere/formulaires/2">Soutenir le Planning Familial</a></li>
@@ -159,3 +162,5 @@ class SiteFooter extends HTMLElement {
 
 customElements.define('site-header', SiteHeader);
 customElements.define('site-footer', SiteFooter);
+
+

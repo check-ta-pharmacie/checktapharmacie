@@ -23,18 +23,54 @@
 <main id="accueil">
   <section class="hero">
     <h1 class="hero__title">Check ta <span class="chalk chalk--violet">pharmacie</span></h1>
-    <p class="hero__subtitle">Un annuaire positif et participatif des pharmacies de l'Isère et au delà, par le Planning Familial 38</p>
 
-    <div class="hero__actions">
+    <p class="hero__subtitle">Un annuaire positif et participatif des pharmacies en Isère, en matière de santé sexuelle, par le Planning Familial 38</p>
+    <div class="hero__intro">
+    <p>
+      Chaque pharmacie est <strong>notée sur 5</strong> pour son accueil en matière de santé sexuelle.
+      <mark class="highlight">Seules celles qui obtiennent plus de 3/5 sont repertoriées.</mark>
+    </p>
+    <p>
+      Tu as vécu une mauvaise expérience ? <strong>Signale-la</strong>: cet avis ne sera pas rendu public,
+      mais il nous permet de mettre à jour les notes et d'accompagner les pharmacies vers de meilleures pratiques.
+    </p>
+  </div>
+    
+    <!--<div class="hero__actions">
       <a class="btn btn--violet" href="recommander.html">
-        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-heart"></use></svg>
-        Recommander une pharmacie
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-bullseye"></use></svg>
+        Renseigner une pharmacie
       </a>
       <a class="btn btn--ink" href="trouver.html">
         <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"></use></svg>
         Trouver une pharmacie
       </a>
+    </div>-->
+    
+    <div class="paths">
+  <a class="path path--violet" href="recommander.html">
+    <div class="path__preview path__preview--form" aria-hidden="true">
+      <div class="mini-stars">★★★★<span>★</span></div>
+      <ul class="mini-checks">
+        <li>Accueil sans jugement</li>
+        <li>Traitement délivré</li>
+        <li>Conseils clairs</li>
+      </ul>
     </div>
+<!--     <h2 class="path__title">Je partage mon expérience</h2> -->
+    <p class="path__text">Bonne ou mauvaise, raconte-nous ton expérience en pharmacie. <strong>2 minutes, anonyme</strong>.</p>
+    <span class="btn btn--violet">Renseigner une pharmacie</span>
+  </a>
+
+  <a class="path path--ink" href="trouver.html">
+    <div class="path__preview path__preview--map" aria-hidden="true">
+      <img src="assets/img/carte-isere-mini.png" alt="">
+    </div>
+<!--     <h2 class="path__title">Je cherche une pharmacie</h2> -->
+    <p class="path__text">Trouve près de chez toi une pharmacie <strong>recommandée</strong> pour son accueil.</p>
+    <span class="btn btn--ink">Trouver une pharmacie</span>
+  </a>
+</div>
 
     <span class="scroll-cue">
       Découvrir le projet
