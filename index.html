@@ -24,28 +24,7 @@
   <section class="hero">
     <h1 class="hero__title">Check ta <span class="chalk chalk--violet">pharmacie</span></h1>
 
-    <p class="hero__subtitle">Un annuaire positif et participatif des pharmacies en Isère, en matière de santé sexuelle, par le Planning Familial 38</p>
-    <div class="hero__intro">
-    <p>
-      Chaque pharmacie est <strong>notée sur 5</strong> pour son accueil en matière de santé sexuelle.
-      <mark class="highlight">Seules celles qui obtiennent plus de 3/5 sont répertoriées.</mark>
-    </p>
-    <p>
-      Tu as vécu une mauvaise expérience ? <strong>Signale-la</strong>: cet avis ne sera pas rendu public,
-      mais il nous permet de mettre à jour les notes et d'accompagner les pharmacies vers de meilleures pratiques.
-    </p>
-  </div>
-    
-    <!--<div class="hero__actions">
-      <a class="btn btn--violet" href="recommander.html">
-        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-bullseye"></use></svg>
-        Renseigner une pharmacie
-      </a>
-      <a class="btn btn--ink" href="trouver.html">
-        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"></use></svg>
-        Trouver une pharmacie
-      </a>
-    </div>-->
+    <p class="hero__subtitle">Un annuaire positif et participatif des pharmacies en Isère, en matière de santé sexuelle, par <a href="https://www.planning-familial.org/fr/leplanning38" target="_blank" rel="noopener"><img src="assets/logos/logo_pf38_horiz.svg" alt="le Planning Familial 38 (site externe)" style="display:inline-block; height:2.5em; vertical-align:middle;"></a></p>
     
     <div class="paths">
   <a class="path path--violet" href="recommander.html">
@@ -58,7 +37,7 @@
       </ul>
     </div>
 <!--     <h2 class="path__title">Je partage mon expérience</h2> -->
-    <p class="path__text">Bonne ou mauvaise, raconte-nous ton expérience en pharmacie. <strong>2 minutes, anonyme</strong>.</p>
+    <p class="path__text">Bonne ou mauvaise, raconte-nous ton expérience: <strong>2 minutes, anonyme</strong>.</p>
     <span class="btn btn--violet">Renseigner une pharmacie</span>
   </a>
 
@@ -82,41 +61,31 @@
        SECTION RÉVÉLÉE — fond ink / texte crème
        Démontre le composant .bloc réutilisable (icône + titre + texte + lien)
        ============================================================ -->
-  <section class="section--ink" id="pourquoi">
+  <section class="hero" id="pourquoi">
     <div class="section__head">
-      <span class="section__eyebrow">Pourquoi cet annuaire?</span>
+      <span class="section__eyebrow">Pourquoi cet annuaire ?</span>
       <h2 class="section__title">Pour se sentir écouté·e, informé·e et bien traité·e</h2>
-      <p> pour des délivrances et conseils relevant de la santé sexuelle. </p>
+      <p class="hero__subtitle">lors d'une visite en pharmacie au sujet de ta santé sexuelle.</p>
     </div>
 
     <div class="blocs">
-          <article class="bloc">
-        <span class="bloc__icon" aria-hidden="true">
-          <svg class="icon"><use href="assets/icons/sprite.svg#icon-users"></use></svg>
-        </span>
-        <h3 class="bloc__title">Un outil construit collectivement</h3>
-        <p class="bloc__text">Chaque recommandation vient d'un témoignage. Ajoute le tien!
-</p>
-        <a class="bloc__link" href="recommander.html">Participer →</a>
-      </article>
-      
-      <article class="bloc">
-        <span class="bloc__icon" aria-hidden="true">
-          <svg class="icon"><use href="assets/icons/sprite.svg#icon-heart"></use></svg>
-        </span>
-        <h3 class="bloc__title">Un annuaire positif</h3>
-        <p class="bloc__text">Nous n’intégrons que les coordonnées de pharmacies nous ayant été recommandées sur des critères positifs.</p>
-        <a class="bloc__link" href="ressources/criteres.html">Voir les critères de l'annuaire →</a>
-      </article>
+      <a class="path path--violet" href="ressources/criteres.html">
+        <h3 class="path__title">Un annuaire positif</h3>
+        <p class="path__text">Chaque pharmacie est notée sur 5 pour son accueil en matière de santé sexuelle. Seules celles qui obtiennent plus de 3/5 sont répertoriées.</p>
+        <span class="bloc__link">Voir les critères de l'annuaire →</span>
+      </a>
 
-      <article class="bloc">
-        <span class="bloc__icon" aria-hidden="true">
-          <svg class="icon"><use href="assets/icons/sprite.svg#icon-shield"></use></svg>
-        </span>
-        <h3 class="bloc__title">Une carte pratique</h3>
-        <p class="bloc__text">Avec des filtres par région, type de visite, raison et critère.</p>
-        <a class="bloc__link" href="trouver.html">Trouver ma pharmacie →</a>
-      </article>
+      <a class="path path--violet" href="recommander.html">
+        <h3 class="path__title">Un outil construit collectivement</h3>
+        <p class="path__text">Chaque note vient d'un témoignage.</p>
+        <span class="bloc__link">Participer →</span>
+      </a>
+
+      <a class="path path--ink" href="recommander.html">
+        <h3 class="path__title">Une mauvaise expérience ?</h3>
+        <p class="path__text">Signale là. Ton avis ne sera pas rendu public, mais il nous permet de mettre à jour les notes et d'accompagner les pharmacies vers de meilleures pratiques.</p>
+        <span class="bloc__link">Renseigner une expérience →</span>
+      </a>
     </div>
   </section>
 </main>

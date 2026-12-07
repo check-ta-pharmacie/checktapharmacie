@@ -22,9 +22,9 @@
   /* rythme */
   --gap-xs: .5rem;
   --gap-sm: 1rem;
-  --gap-md: 2rem;
-  --gap-lg: 4rem;
-  --gap-xl: 7rem;
+  --gap-md: 1.5rem;
+  --gap-lg: 3.5rem;
+  --gap-xl: 5rem;
 
   --header-h: 84px;
 }
@@ -259,17 +259,18 @@ site-header{
   align-items:center;
   justify-content:center;
   text-align:center;
-  padding: var(--gap-xl) var(--gap-md);
+  padding: var(--gap-lg) var(--gap-md);
   gap: var(--gap-md);
 }
 .hero__title{
-  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-size: clamp(2.4rem, 4.5vw, 3.6rem);
   line-height:1.05;
   max-width: 16ch;
 }
 .hero__subtitle{
-  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
-  max-width: 46ch;
+  font-size: clamp(1.05rem, 1.6vw, 1.1rem);
+  max-width: 51ch;
+  margin: 0 auto;
   color: var(--ink);
   opacity:.8;
 }
@@ -332,7 +333,7 @@ site-header{
   gap: 1.5rem;
   width: 100%;
   max-width: 900px;
-  margin: 2.5rem auto 0;
+  margin: .5rem auto 0;
 }
 
 .path {
@@ -376,18 +377,17 @@ site-header{
 .path .btn   { margin-top: auto; }
 
 /* ============================================================
-   6. SECTION SOMBRE — révélée au scroll (fond ink, texte crème)
+   6. SECTION « POURQUOI » — titres de section + lien de bloc
    ============================================================ */
-.section--ink{
-  --page-bg: var(--ink);
-  --page-fg: var(--cream);
-  background: var(--ink);
-  color: var(--cream);
+/* ============================================================
+   6. SECTION « POURQUOI » — page d'accueil, sous le hero
+   ============================================================ */
+.section{
   padding: var(--gap-xl) var(--gap-lg);
 }
 .section__head{
   max-width: 60ch;
-  margin: 0 auto var(--gap-lg);
+  margin: 0 auto var(--gap-md);
   text-align:center;
 }
 .section__eyebrow{
@@ -400,12 +400,14 @@ site-header{
   margin-bottom: var(--gap-xs);
 }
 .section__title{ font-size: clamp(1.8rem, 3vw, 2.6rem); }
+.section .hero__intro{ margin-bottom: var(--gap-lg); }
 
-/* Bloc — composant réutilisable partout : icône + titre + texte + lien */
+/* Bloc — icône + titre + texte + lien */
 .blocs{
   display:grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: var(--gap-md);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1.5rem;
+  width: 100%;
   max-width: 1100px;
   margin: 0 auto;
 }
@@ -414,14 +416,14 @@ site-header{
   flex-direction:column;
   gap: var(--gap-xs);
   padding: var(--gap-md);
-  border: 1.5px solid rgba(249,239,229,.25);
-  border-radius: 6px;
+  background: #fffcf8;
+  border-radius: 12px;
 }
 .bloc__icon{
   width:40px; height:40px;
   border-radius:50%;
   background: var(--teal);
-  color: var(--ink);
+  color: var(--cream);
   display:flex; align-items:center; justify-content:center;
   margin-bottom:.3rem;
 }
@@ -429,28 +431,16 @@ site-header{
 .bloc__title{ font-family: var(--font-title); font-size:1.15rem; font-weight:700; }
 .bloc__text{ font-size:.95rem; opacity:.85; }
 .bloc__link{
-  margin-top:.4rem;
+  margin-top: auto;
+  padding-top:.4rem;
   font-family: var(--font-mono);
   font-size:.82rem;
-  color: var(--teal);
+  color: var(--violet);
   display:inline-flex;
   align-items:center;
   gap:.3rem;
 }
-
-/* Page « En savoir plus » */
-.link-group + .link-group{ margin-top: var(--gap-lg); }
-.content .link-list{ gap: var(--gap-sm); margin: 0; }
-.content .link-list li{ padding: 0 0 var(--gap-sm); border-bottom: 1px solid rgba(47,45,76,.15); }
-.content .link-list li::before{ display: none; }
-.content .link-list a{
-  font-family: var(--font-title);
-  font-weight: 700;
-  font-size: 1.15rem;
-  text-decoration: none;
-}
-.content .link-list a::after{ content: " →"; color: var(--violet); }
-.content .link-list p{ margin: .2rem 0 0; font-size: .95rem; opacity: .7; }
+.bloc__link:hover{ color: var(--violet-dark); }
 
 /* ============================================================
    7. BANDEAU INFÉRIEUR
@@ -961,8 +951,8 @@ site-footer{
   border-bottom: 2px solid var(--ink);
   padding: var(--gap-sm);
   z-index: 999;
-  .paths{ grid-template-columns: 1fr; }
   }
+  .paths{ grid-template-columns: 1fr; }
   .nav__dropdown{
   display: none;
   position: static;
@@ -984,8 +974,8 @@ site-footer{
   .nav.is-open .nav__list{ display: flex; }
     .nav__burger{ display:block; }
   .hero{ padding: var(--gap-lg) var(--gap-sm); }
-  .section--ink{ padding: var(--gap-lg) var(--gap-sm); }
-  site-footer{ padding: var(--gap-md) var(--gap-sm); }
+  .section{ padding: var(--gap-lg) var(--gap-sm); }
+  .site-footer{ padding: var(--gap-md) var(--gap-sm); }
   .footer__list{ flex-wrap:wrap; justify-content:center; row-gap: var(--gap-xs); }
   .scale{ flex-direction: column; align-items: flex-start; gap: .4rem; }
   .scale__end{ max-width: none; }
