@@ -615,6 +615,10 @@ site-footer{
 .content__card .content__notice{ margin-top: 0; }
 .content__card ul{ margin-bottom: 0; }
 
+.content .list-light{ gap: .1rem; }
+.content .list-light li{ padding-left: 0; font-size: .95rem; }
+.content .list-light li::before{ display: none; }
+
 /* ============================================================
    10. FORMULAIRE — composants réutilisables
    (questionnaire, futur formulaire de contact, etc.)
