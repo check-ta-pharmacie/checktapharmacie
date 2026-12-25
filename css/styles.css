@@ -98,6 +98,7 @@ p{ margin:0; line-height: 1.6; }
   background-size: 100% 100%;
 }
 .chalk--violet::before{ background-image: url("../assets/graphics/chalk-violet.svg"); }
+.chalk--paleviolet::before{ background-image: url("../assets/graphics/chalk-pale-violet.svg"); }
 .chalk--teal::before{   background-image: url("../assets/graphics/chalk-teal.svg"); }
 .chalk--ink::before{    background-image: url("../assets/graphics/chalk-ink.svg"); }
 .chalk--dark-cream::before{    background-image: url("../assets/graphics/chalk-dark-cream.svg"); }
@@ -811,6 +812,7 @@ site-footer{
   border-radius: 8px;
   overflow: hidden;
   margin-bottom: var(--gap-lg);
+  isolation: isolate;
 }
 #map{ height: 470px; width: 100%; background: var(--cream-soft); }
 
@@ -873,7 +875,7 @@ site-footer{
   position: relative;
   height: 8px;
   border-radius: 999px;
-  margin: .35rem 0 .1rem;
+  margin: .35rem 8px .1rem;
 }
 .rating-bar__track{
   position:absolute; inset:0;
@@ -890,7 +892,7 @@ site-footer{
   box-shadow: 0 0 0 1px rgba(47,45,76,.25);
   transform: translate(-50%,-50%);
 }
-.rating-bar--lg{ height: 12px; }
+.rating-bar--lg{ height: 12px; margin-left: 10px; margin-right: 10px; }
 .rating-bar--lg .rating-bar__pointer{ width:20px; height:20px; }
 
 /* Contenu de la popup Leaflet (pharmacie sélectionnée) */
@@ -1185,11 +1187,22 @@ site-footer{
 /* ============================================================
    15. PAGE THÈMES — menu déroulant + blocs dépliables
    ============================================================ */
-.theme-picker{ margin-top: var(--gap-lg); }
+/* ============================================================
+   15. PAGE THÈMES — boutons dépliables + blocs dépliables
+   ============================================================ */
+.themes{ margin-top: var(--gap-lg); }
+.theme + .theme{ margin-top: .5rem; }
+.theme{ scroll-margin-top: calc(var(--header-h) + 1rem); }
 
-.theme[hidden]{ display: none; }
-.theme + .theme{ margin-top: var(--gap-xl); }   /* sans JS : thèmes à la suite */
+.theme__toggle{
+  width: 100%;
+  justify-content: space-between;
+  text-align: left;
+}
+.theme__toggle::after{ content: "+"; font-size: 1.3rem; line-height: 1; }
+.theme__toggle[aria-expanded="true"]::after{ content: "–"; }
 
+.theme__panel{ padding: var(--gap-md) 0 var(--gap-lg); }
 .disclosure > summary{
   font-family: var(--font-title);
   font-weight: 700;

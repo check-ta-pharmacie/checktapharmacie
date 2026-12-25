@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Recommander une pharmacie — Planning Familial 38</title>
+<title>Renseigner une pharmacie — Planning Familial 38</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Condensed:wght@400;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -22,14 +22,23 @@
      ============================================================ -->
 <main>
   <article class="content">
-
+<!--
     <header class="content__intro">
-<!--       <span class="section__eyebrow">Contribuer à l'annuai re</span> -->
       <h1 class="content__title"><span class="chalk chalk--teal">Recommander</span> une pharmacie</h1>
       <p class="content__lead">
       Ca prend <strong>3 minutes </strong> et c'est <strong>anonyme</strong>.</p>
-      
-    </header>
+    </header>-->
+    
+        <div class="content__cta">
+          <p class="content__cta-note">3 minutes · anonyme · un questionnaire par pharmacie</p>
+
+      <a class="btn btn--ink btn--lg" href="questionnaire.html">
+<!--         <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-heart"></use></svg> -->
+        Renseigner une pharmacie
+      </a>
+      <br>
+      <br>
+    </div>
 
     <div class="content__card">
       <span class="content__notice">Attention</span>
@@ -65,15 +74,6 @@
     this.setAttribute('aria-expanded', String(!ouvert));
   });
 </script>
-
-    <div class="content__cta">
-          <p class="content__cta-note">3 minutes · anonyme · un questionnaire par pharmacie</p>
-
-      <a class="btn btn--ink btn--lg" href="questionnaire.html">
-<!--         <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-heart"></use></svg> -->
-        Remplir le questionnaire
-      </a>
-    </div>
 
   </article>
 </main>

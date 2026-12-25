@@ -54,7 +54,7 @@ class SiteHeader extends HTMLElement {
   <nav class="nav" aria-label="Navigation principale">
     <ul class="nav__list">
       <li><a class="nav__link" href="${ROOT}index.html">Accueil</a></li>
-      <li><a class="nav__link" href="${ROOT}recommander.html">Recommander une pharmacie</a></li>
+      <li><a class="nav__link" href="${ROOT}recommander.html">Renseigner une pharmacie</a></li>
       <li><a class="nav__link" href="${ROOT}trouver.html">Trouver une pharmacie</a></li>
       <li class="nav__item--dropdown">
         <a class="nav__link" href="${ROOT}ressources.html" aria-haspopup="true">

@@ -27,47 +27,36 @@
     <strong>Petit rappel&nbsp;:</strong> une pharmacie est une entreprise privée, pas un service public. Les pharmacien·nes ne sont pas des fonctionnaires et les médicaments ne sont pas gratuits. Si les patient·es ne paient souvent rien au comptoir avec une ordonnance et une carte Vitale, c'est parce que la pharmacie facture la Sécurité sociale et la mutuelle (le "tiers payant") plutôt que les patient·es directement. 
   </p>
 </div>    
-
-        <details>
-      <summary style="font-family:var(--font-mono); font-weight:300; font-size:0.95rem; cursor:pointer; padding:.8em 0; margin-top:1.5rem; color:var(--teal);">
-<span class="chalk chalk--dark-cream">Focus:</span> les missions des pharmacien·nes
-</summary>
-    <div class="content__card">
-      <p>Une pharmacie est le seul lieu où l'on peut se procurer des médicaments, avec ou sans ordonnance. Mais le rôle des pharmacien·nes va bien au-delà. Le métier de pharmacien·ne repose autant sur le conseil que sur la délivrance : expliquer un traitement, repérer une interaction ou un risque, orienter vers la bonne interlocutrice ou interlocuteur, répondre à une question sans jugement. Les pharmacien·nes sont aussi des actrices et acteurs de prévention et de suivi : vaccination, dépistages, bilans de prévention selon l'âge, accompagnement des femmes enceintes ou des personnes suivant un traitement chronique. Écoute et accompagnement font partie intégrante du métier de pharmacien·ne.</p>
-      <p class="form-section__hint">Source&nbsp;: <a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli — Les missions du pharmacien d'officine</a></p>
-    </div>
-  </details>
+    
+<div class="content__callout" id="callout-pharmaciens" tabindex="0" role="button" aria-expanded="false"
+     style="cursor:pointer;">
+  <p>
+    <strong> Focus: </strong>les missions des pharmacien·nes:
+    <span class="callout__suite" hidden> Une pharmacie est le seul lieu où l'on peut se procurer des médicaments, avec ou sans ordonnance. Mais le rôle des pharmacien·nes va bien au-delà. Le métier de pharmacien·ne repose autant sur le conseil que sur la délivrance : expliquer un traitement, repérer une interaction ou un risque, orienter vers la bonne interlocutrice ou interlocuteur, répondre à une question sans jugement. Les pharmacien·nes sont aussi des actrices et acteurs de prévention et de suivi : vaccination, dépistages, bilans de prévention selon l'âge, accompagnement des femmes enceintes ou des personnes suivant un traitement chronique. Écoute et accompagnement font partie intégrante du métier de pharmacien·ne.
+    Source&nbsp;: <a href="https://www.ameli.fr/assure/sante/medicaments/missions-pharmacien" target="_blank" rel="noopener">Ameli — Les missions du pharmacien d'officine</a>
+      </span>
+    <span class="callout__ellipsis">[…]</span>
+  </p>
+</div>
   
   <p class="form-section__hint" style="margin-top:.6rem;">
       Dernière mise à jour de la page: 30/11/2026</p>
   
 <!-- ============================================================
-     MENU DÉROULANT
+     THÈMES — un bouton par thème, le texte s'ouvre au clic
      ============================================================ -->
-<div class="form-question theme-picker">
-  <label class="form-question__label" for="theme-select">Choisis un thème</label>
-  <select class="form-select" id="theme-select">
-    <option value="contraception">Contraception et préservatifs</option>
-    <option value="contraception-urgence">Contraception d'urgence</option>
-    <option value="grossesse">Grossesse et test de grossesse</option>
-    <option value="ivg">IVG (interruption volontaire de grossesse)</option>
-    <option value="vih-ist">VIH et IST : prévention et dépistage</option>
-    <option value="vaccination">Vaccins liés à la santé sexuelle</option>
-    <option value="protections">Protections hygiéniques réutilisables</option>
-    <option value="violences">Violences conjugales, sexistes et sexuelles</option>
-    <option value="symptomes">Symptômes et gênes génitales</option>
-    <option value="transition">Traitement hormonal de transition</option>
-    <option value="don-ovocytes">Don d'ovocytes</option>
-    <option value="sante-mentale">Santé mentale et sexualité</option>
-  </select>
-</div>
+<div class="themes">
 
 
 <!-- ============================================================
      CONTRACEPTION
      ============================================================ -->
 <section class="theme" id="contraception">
-  <h2 class="form-section__title">Contraception et préservatifs</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="contraception-texte">Contraception et préservatifs</button>
+  </h2>
+  <div class="theme__panel" id="contraception-texte">
+
   <p>Il n'existe pas de « meilleure » contraception : la bonne, c'est celle que tu choisis, en fonction de ta vie, de ton corps et de tes envies. Pilule, implant, DIU (stérilet), anneau, patch, diaphragme, préservatifs… tu as le droit d'être informé·e sur toutes les méthodes et d'en changer. Seuls les préservatifs (externes et internes) protègent aussi du VIH et des IST.</p>
   <p>Remboursés à 100 % pour toute personne de moins de 26 ans : certaines pilules, les implants hormonaux, les progestatifs injectables, les dispositifs intra-utérins (DIU), les diaphragmes, ainsi que certains préservatifs et certains autres moyens de contraception. L'anneau, le patch et certaines pilules ne sont pas remboursés.</p>
 
@@ -135,6 +124,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -142,11 +132,15 @@
      CONTRACEPTION D'URGENCE
      ============================================================ -->
 <section class="theme" id="contraception-urgence">
-  <h2 class="form-section__title">Contraception d'urgence</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="contraception-urgence-texte">Contraception d'urgence</button>
+  </h2>
+  <div class="theme__panel" id="contraception-urgence-texte">
+
   <p>La contraception d'urgence (« pilule du lendemain ») est délivrée <strong>gratuitement et sans ordonnance</strong> en pharmacie, quel que soit ton âge. Plus elle est prise tôt, plus elle est efficace.</p>
   
     <details class="disclosure disclosure--focus">
-    <summary><span class="chalk chalk--dark-cream">Focus :</span> les deux pilules de contraception d'urgence</summary>
+    <summary><span class="chalk chalk--dark-cream">Focus :</span> les deux pilules de contraception d'urgence [...]</summary>
     <div class="content__card">
       <p><strong>Norlévo©</strong> et ses génériques (lévonorgestrel : Biogaran, Mylan, EG, Cristers)<br>
       1 comprimé, à prendre dans les 3 jours suivant un rapport non protégé ou mal protégé.</p>
@@ -196,6 +190,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -203,7 +198,11 @@
      GROSSESSE ET TEST DE GROSSESSE
      ============================================================ -->
 <section class="theme" id="grossesse">
-  <h2 class="form-section__title">Grossesse et test de grossesse</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="grossesse-texte">Grossesse et test de grossesse</button>
+  </h2>
+  <div class="theme__panel" id="grossesse-texte">
+
   <p>Un retard de règles, un doute après un rapport ? Un test de grossesse permet d'être fixé·e. Quel que soit le résultat, tu peux être accompagné·e sans jugement, que tu souhaites poursuivre la grossesse ou non.</p>
 
   <p><strong>Test urinaire</strong><br>
@@ -232,6 +231,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -239,7 +239,11 @@
      IVG
      ============================================================ -->
 <section class="theme" id="ivg">
-  <h2 class="form-section__title">IVG (interruption volontaire de grossesse)</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="ivg-texte">IVG (interruption volontaire de grossesse)</button>
+  </h2>
+  <div class="theme__panel" id="ivg-texte">
+
   <p>Toute personne enceinte, majeure ou mineure, peut décider seule d'interrompre sa grossesse. L'IVG est possible jusqu'à <strong>14 semaines de grossesse</strong> (16 semaines après le début des dernières règles) et prise en charge à <strong>100 %</strong> par l'Assurance Maladie, pour tout le monde.</p>
   <p>Deux méthodes existent : médicamenteuse ou instrumentale (par aspiration). Le choix dépend de toi et du stade de la grossesse.</p>
 
@@ -280,6 +284,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -287,7 +292,11 @@
      VIH / IST
      ============================================================ -->
 <section class="theme" id="vih-ist">
-  <h2 class="form-section__title">VIH et IST : prévention et dépistage</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="vih-ist-texte">VIH et IST : prévention et dépistage</button>
+  </h2>
+  <div class="theme__panel" id="vih-ist-texte">
+
   <p>Les infections sexuellement transmissibles (IST) passent souvent inaperçues : seul un test permet de savoir. Les préservatifs externes et internes sont le seul moyen de se protéger à la fois du VIH et des autres IST. Il existe aussi des traitements de prévention du VIH, avant ou après une prise de risque.</p>
 
   <details class="disclosure">
@@ -349,6 +358,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -356,7 +366,11 @@
      VACCINATION
      ============================================================ -->
 <section class="theme" id="vaccination">
-  <h2 class="form-section__title">Vaccins liés à la santé sexuelle</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="vaccination-texte">Vaccins liés à la santé sexuelle</button>
+  </h2>
+  <div class="theme__panel" id="vaccination-texte">
+
   <p>Certaines infections qui se transmettent lors des rapports sexuels peuvent être évitées grâce à un vaccin. Les pharmacien·nes peuvent prescrire et faire ces vaccins directement, à partir de 11 ans.</p>
 
   <p><strong>Papillomavirus (HPV)</strong><br>
@@ -386,6 +400,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -393,7 +408,11 @@
      PROTECTIONS HYGIÉNIQUES RÉUTILISABLES
      ============================================================ -->
 <section class="theme" id="protections">
-  <h2 class="form-section__title">Protections hygiéniques réutilisables</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="protections-texte">Protections hygiéniques réutilisables</button>
+  </h2>
+  <div class="theme__panel" id="protections-texte">
+
   <p>Depuis le 1ᵉʳ octobre 2026, les culottes et coupes menstruelles peuvent être remboursées en pharmacie. Les protections jetables ne sont pas concernées.</p>
 
   <details class="disclosure" name="age-protections">
@@ -425,6 +444,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -432,7 +452,11 @@
      VIOLENCES
      ============================================================ -->
 <section class="theme" id="violences">
-  <h2 class="form-section__title">Violences conjugales, sexistes et sexuelles</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="violences-texte">Violences conjugales, sexistes et sexuelles</button>
+  </h2>
+  <div class="theme__panel" id="violences-texte">
+
   <p>Violences dans le couple, agression sexuelle, viol, harcèlement : la personne qui les subit n'est <strong>jamais responsable</strong>. Tu peux en parler, être écouté·e et accompagné·e, même longtemps après les faits.</p>
 
   <p><strong>En pharmacie</strong><br>
@@ -470,6 +494,7 @@
       <!-- Ajouter ici les associations locales (Isère) -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -477,7 +502,11 @@
      SYMPTÔMES ET GÊNES GÉNITALES
      ============================================================ -->
 <section class="theme" id="symptomes">
-  <h2 class="form-section__title">Symptômes et gênes génitales</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="symptomes-texte">Symptômes et gênes génitales</button>
+  </h2>
+  <div class="theme__panel" id="symptomes-texte">
+
   <p>Démangeaisons, brûlures, pertes inhabituelles, douleurs en urinant… Ces gênes sont fréquentes et on peut en parler sans honte au comptoir. Le ou la pharmacien·ne peut te conseiller, te proposer un traitement ou t'orienter vers un·e médecin ou une sage-femme.</p>
 
   <p><strong>Mycose génitale</strong><br>
@@ -506,6 +535,7 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -513,7 +543,11 @@
      TRANSITION HORMONALE
      ============================================================ -->
 <section class="theme" id="transition">
-  <h2 class="form-section__title">Traitement hormonal de transition</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="transition-texte">Traitement hormonal de transition</button>
+  </h2>
+  <div class="theme__panel" id="transition-texte">
+
   <p>Les personnes trans ont droit à un accueil respectueux en pharmacie, avec le prénom et les pronoms qu'elles utilisent, même s'ils ne correspondent pas encore à ceux de la carte Vitale.</p>
 
   <p><strong>Accès aux hormones</strong><br>
@@ -539,6 +573,7 @@
       <!-- Ajouter ici les associations locales (Isère / Grenoble) -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -546,7 +581,11 @@
      DON D'OVOCYTES
      ============================================================ -->
 <section class="theme" id="don-ovocytes">
-  <h2 class="form-section__title">Don d'ovocytes</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="don-ovocytes-texte">Don d'ovocytes</button>
+  </h2>
+  <div class="theme__panel" id="don-ovocytes-texte">
+
   <p>Donner ses ovocytes permet à des personnes qui ne peuvent pas en produire de devenir parents. En France, le don est <strong>volontaire et gratuit</strong> : la donneuse ou le donneur n'est pas rémunéré·e, mais tous ses frais sont pris en charge.</p>
 
   <p><strong>Qui peut donner ?</strong><br>
@@ -572,6 +611,7 @@
       <!-- Ajouter ici le centre de don le plus proche -->
     </ul>
   </aside>
+  </div>
 </section>
 
 
@@ -579,7 +619,11 @@
      SANTÉ MENTALE ET SEXUALITÉ
      ============================================================ -->
 <section class="theme" id="sante-mentale">
-  <h2 class="form-section__title">Santé mentale et sexualité</h2>
+  <h2 class="theme__heading">
+    <button type="button" class="btn btn--outline theme__toggle" aria-expanded="true" aria-controls="sante-mentale-texte">Santé mentale et sexualité</button>
+  </h2>
+  <div class="theme__panel" id="sante-mentale-texte">
+
   <p>Anxiété autour des rapports, douleurs, baisse de désir, difficultés d'érection, vaginisme, mal-être après des violences, questionnements sur son orientation ou son identité… La sexualité et la santé mentale sont liées, et ces difficultés méritent d'être prises au sérieux.</p>
 
   <p><strong>À qui en parler ?</strong><br>
@@ -608,7 +652,9 @@
       <!-- Ajouter ici d'autres liens -->
     </ul>
   </aside>
+  </div>
 </section>
+</div>
 
 
 
