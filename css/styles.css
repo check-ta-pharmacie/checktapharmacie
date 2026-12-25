@@ -875,7 +875,7 @@ site-footer{
   position: relative;
   height: 8px;
   border-radius: 999px;
-  margin: .35rem 8px .1rem;
+/*   margin: .35rem 8px .1rem; */
 }
 .rating-bar__track{
   position:absolute; inset:0;
@@ -892,7 +892,7 @@ site-footer{
   box-shadow: 0 0 0 1px rgba(47,45,76,.25);
   transform: translate(-50%,-50%);
 }
-.rating-bar--lg{ height: 12px; margin-left: 10px; margin-right: 10px; }
+.rating-bar--lg{ height: 12px; }
 .rating-bar--lg .rating-bar__pointer{ width:20px; height:20px; }
 
 /* Contenu de la popup Leaflet (pharmacie sélectionnée) */
