@@ -6,6 +6,7 @@
   - Liste sous la carte = pharmacies visibles dans le cadrage actuel
   - Clic sur un marqueur = popup avec le détail des notes par critère
   - Filtre par raison de la visite (Information / Délivrance)
+  - Recherche d'un lieu (géocodage IGN) + bouton « Autour de moi »
 */
 
 const CRITERES = [
@@ -101,6 +102,78 @@ const CRITERE_LABELS = {
   experience: 'Expérience positive'
 };
 
+/* ============================================================
+   RECHERCHE D'UN LIEU
+   Géocodage : service public de l'IGN (Géoplateforme), gratuit,
+   sans clé. La position « Autour de moi » reste dans le navigateur.
+   ============================================================ */
+function initRechercheLieu(map){
+  const form   = document.getElementById('map-search');
+  const input  = document.getElementById('map-search-input');
+  const msg    = document.getElementById('map-search-msg');
+  const locate = document.getElementById('map-locate');
+  if(!form || !input || !msg) return;   // bloc absent du HTML : on ne fait rien
+
+  let repere = null;
+  const afficherMsg = texte => { msg.textContent = texte; };
+
+  function montrerLieu(lat, lon, label, zoom){
+    if(repere) repere.remove();
+    repere = L.circleMarker([lat, lon], {
+      radius: 9, color: '#2f2d4c', weight: 3, fillColor: '#009b87', fillOpacity: 1
+    }).addTo(map).bindTooltip(label);
+    // La liste se met à jour toute seule via l'événement "moveend"
+    map.setView([lat, lon], zoom);
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const q = input.value.trim();
+    if(q.length < 3){ afficherMsg('Tape au moins 3 caractères.'); return; }
+
+    afficherMsg('Recherche…');
+    try{
+      // lat/lon : favorise les résultats proches de Grenoble / de l'Isère
+      const url = 'https://data.geopf.fr/geocodage/search?limit=1&lat=45.19&lon=5.72&q='
+                + encodeURIComponent(q);
+      const res = await fetch(url);
+      if(!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const lieu = data.features && data.features[0];
+
+      if(!lieu){
+        afficherMsg('Aucun lieu trouvé. Essaie avec une ville ou un code postal.');
+        return;
+      }
+      const [lon, lat] = lieu.geometry.coordinates;
+      const zoom = lieu.properties.type === 'municipality' ? 13 : 15;
+      montrerLieu(lat, lon, lieu.properties.label, zoom);
+      afficherMsg(`Pharmacies autour de : ${lieu.properties.label}`);
+    }catch(err){
+      console.error('Recherche de lieu impossible :', err);
+      afficherMsg('La recherche ne fonctionne pas pour le moment. Réessaie plus tard.');
+    }
+  });
+
+  if(locate){
+    locate.addEventListener('click', () => {
+      if(!navigator.geolocation){
+        afficherMsg('Ton navigateur ne permet pas la géolocalisation.');
+        return;
+      }
+      afficherMsg('Localisation…');
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          montrerLieu(pos.coords.latitude, pos.coords.longitude, 'Ta position', 14);
+          afficherMsg('Pharmacies autour de ta position');
+        },
+        () => afficherMsg("Impossible d'accéder à ta position. Tu peux chercher un lieu à la place."),
+        { timeout: 10000 }
+      );
+    });
+  }
+}
+
 async function init(){
   const listEl = document.getElementById('pharmacy-list');
   const critereLabelEl = document.getElementById('liste-critere-label');
@@ -117,9 +190,14 @@ async function init(){
     maxZoom: 19
   }).addTo(map);
 
+  // ---------- Recherche d'un lieu / Autour de moi ----------
+  // Placé avant le chargement des données : la recherche fonctionne
+  // même si l'annuaire ne se charge pas.
+  initRechercheLieu(map);
+
   let pharmacies = [];
   try{
-    const res = await fetch('assets/data/annuaire.json');
+    const res = await fetch('https://api.checktapharmacie.fr/data/annuaire.json');
     if(!res.ok) throw new Error(`HTTP ${res.status}`);
     pharmacies = await res.json();
   }catch(err){

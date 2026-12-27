@@ -13,7 +13,7 @@
     moyenne par raison de visite ou par motif.
 */
 
-const API_URL = "https://VOTRE-BACKEND.example/api";
+const API_URL = "https://api.checktapharmacie.fr/api";
 
 const MOTIF_LABELS = {
   preservatif: "Préservatif", contraception: "Contraception",

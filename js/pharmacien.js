@@ -14,7 +14,7 @@
   fois qu'il sera en place.
 */
 
-const API_URL = "https://VOTRE-BACKEND.example/api/retraits";
+const API_URL = "https://api.checktapharmacie.fr/api/retraits";
 
 // Sert au calcul du temps de remplissage (signal anti-bot, comme pour
 // le questionnaire).
@@ -25,7 +25,7 @@ let pharmaciesParLibelle = new Map();
 async function loadPharmacies(){
   const datalist = document.getElementById('pharmacies-retrait-list');
   try{
-    const res = await fetch('../assets/data/annuaire.json');
+    const res = await fetch('https://api.checktapharmacie.fr/data/pharmacies.json');
     const pharmacies = await res.json();
     pharmacies
       .sort((a, b) => a.name.localeCompare(b.name, 'fr'))

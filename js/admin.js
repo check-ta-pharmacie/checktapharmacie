@@ -7,7 +7,7 @@
   Authorization de chaque requête.
 */
 
-const API_URL = "https://VOTRE-BACKEND.example/api";
+const API_URL = "https://api.checktapharmacie.fr/api";
 
 const TOKEN_KEY = "checktapharmacie_admin_token";
 

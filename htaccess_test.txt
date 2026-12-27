@@ -1,0 +1,5 @@
+# À envoyer sur OVH sous le nom ".htaccess" dans le dossier www/test/ :
+# demande aux moteurs de recherche de ne pas référencer le site temporaire.
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

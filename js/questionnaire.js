@@ -10,7 +10,7 @@
   une fois qu'il est en place (PocketBase, API Python, etc.).
 */
 
-const API_URL = "https://VOTRE-BACKEND.example/api/reponses";
+const API_URL = "https://api.checktapharmacie.fr/api/reponses";
 
 // Enregistré au chargement de la page — sert à calculer le temps de
 // remplissage, un des signaux anti-bot vérifiés côté backend.
@@ -21,7 +21,7 @@ let pharmaciesParLibelle = new Map();
 async function loadPharmacies(){
   const datalist = document.getElementById('pharmacies-list');
   try{
-    const res = await fetch('assets/data/pharmacies.json');
+    const res = await fetch('https://api.checktapharmacie.fr/data/pharmacies.json');
     const pharmacies = await res.json();
     pharmacies.forEach(p => {
       // Le libellé combine nom + adresse complète (rue, ville, code postal)
